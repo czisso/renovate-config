@@ -110,13 +110,13 @@
       "automerge": false
     },
     {
-      "description": "Version ceilings carried over from the preset this file replaces. Node 25 is ahead of the apps' .nvmrc and of the apollo fixer images.",
+      "description": "Version ceilings carried over from the preset this file replaces. Node stays on the LTS line the apps and the apollo fixer images are pinned to: .nvmrc, engines.node, @types/node, .devcontainer/Dockerfile and the three digest-pinned node:26-bookworm-slim images move together or not at all. Raised from <25 to <27 on 2026-12-01: Node 26 went LTS 2026-10-28 and Vercel offers 26.x for builds and functions. Node 27 will never go LTS; raise this to <29 when Node 28 goes LTS (expected October 2027) and Vercel offers it, and not before -- see apollo item 138.",
       "matchPackageNames": [
         "@types/node",
         "mcr.microsoft.com/devcontainers/javascript-node",
         "node"
       ],
-      "allowedVersions": "<25"
+      "allowedVersions": "<27"
     },
     {
       "matchDepNames": ["typescript"],
